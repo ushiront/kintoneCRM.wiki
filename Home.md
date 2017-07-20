@@ -1,5 +1,5 @@
 # Index
-1. kintone CRM を作ろう（テンプレート編）
+1. [kintone CRM を作ろう（テンプレート編）](https://github.com/ushiront/kintoneCRM/wiki/kintone-crm)
 2. kintoneアプリをはじめから作ろう（ドラッグ・アンド・ドロップ編）
 3. 複数アプリを関連付けよう（Relatinal）
 4. Zapierを使ってGmailと連携しよう
