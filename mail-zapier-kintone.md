@@ -1,6 +1,5 @@
 ### Scenario
-今まで個人に集まっていた問い合わせメールを代表メールにして、受信したらkintoneアプリ（問い合わせアプリ）に登録する。  
-※問い合わせアプリの作り方は[こちら](https://github.com/ushiront/kintoneCRM/wiki/kintone-Inquiry)
+今まで個人に集まっていた問い合わせメールを代表メールにして、受信したらkintoneアプリ（問い合わせアプリ）に登録する。※問い合わせアプリの作り方は[こちら](https://github.com/ushiront/kintoneCRM/wiki/kintone-Inquiry)
 <img width="600" src="https://user-images.githubusercontent.com/10201686/28452257-ad224e12-6da6-11e7-872b-2f849778b2dd.png">
 
 ### [What's Zapier](https://zapier.com/help/what-is-zapier/)
