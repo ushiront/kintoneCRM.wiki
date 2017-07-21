@@ -11,7 +11,7 @@
 * PC Mac/Windows
 * Chromeブラウザ推奨
 * [Zapier](https://zapier.com/)アカウント ※Free Forever~
-* Gmailアカウント
+* [Gmail](https://www.google.com/gmail)アカウント
 * kintone開発者ライセンス  
   * すでにkintoneのアカウント持ってる方  
     システム管理権限が必要です  
