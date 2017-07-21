@@ -13,7 +13,8 @@
 * [Zapier](https://zapier.com/)アカウント ※Free Forever~
 * Gmailアカウント
 * kintone開発者ライセンス  
-  * すでにkintoneのアカウント持ってる方:システム管理権限が必要です  
+  * すでにkintoneのアカウント持ってる方  
+    システム管理権限が必要です  
   * kintoneのアカウントをお持ちでない方  
 こちらの手順に従って開発者ライセンスの取得をお願いします。  
 https://developer.cybozu.io/hc/ja/articles/115002588523  
