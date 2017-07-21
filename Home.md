@@ -29,6 +29,7 @@ https://developer.cybozu.io/hc/ja/articles/115002588523
 5. Webhookを使って翻訳しよう
 
 ## Reference
+* [Excelに依存していた情報共有から脱却サイト](https://kintone.cybozu.com/jp/ad029/)
 * [Gmailをkintoneに連携 from Joyzo](https://www.joyzo.co.jp/blog/1002)
 * [Zapierでレコード内容を翻訳してみよう](https://developer.cybozu.io/hc/ja/articles/115001618243)
 * [kintone connect to Zapier](https://www.slideshare.net/takashiushirosako/kintoneconnectzapier)
