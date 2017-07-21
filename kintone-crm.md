@@ -1,4 +1,4 @@
-## OK
+## Make "kintone CRM" by template apps
 ### Create App    
 <img width="500" src="https://user-images.githubusercontent.com/10201686/28442976-2f0a25b0-6d68-11e7-950e-9dc2aade7d27.png">
 
