@@ -109,6 +109,11 @@ ZAP name を入れて、OFF → ON に切り替える。
 
 <img width="600" src="https://user-images.githubusercontent.com/10201686/28486789-0eb481e2-6e3b-11e7-8c7d-70d844bc3556.png">
 
+## Try
+
+<img width="800" src="https://user-images.githubusercontent.com/10201686/28486006-b1846bac-6e32-11e7-9bb1-df65bc112b9e.png">
+
+
 
 
 
