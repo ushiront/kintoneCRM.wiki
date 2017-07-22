@@ -33,7 +33,7 @@ https://developer.cybozu.io/hc/ja/articles/115002588523
 * [Gmailをkintoneに連携 from Joyzo](https://www.joyzo.co.jp/blog/1002)
 * [Zapierでレコード内容を翻訳してみよう](https://developer.cybozu.io/hc/ja/articles/115001618243)
 * [kintone connect to Zapier](https://www.slideshare.net/takashiushirosako/kintoneconnectzapier)
-* [カンタンマップ for kintone](https://kintone-sol.cybozu.co.jp/integrate/atcreation001.html)
+* [カンタンマップ for kintone](https://kintone-sol.cybozu.co.jp/integrate/atcreation001.html)  
 kintoneのデータをiPad/iPhoneの地図上に表示させ、顧客や施設の情報を地図から見ることができ、現場での作業を効率的に進めたい企業様にご活用頂けます。
 
 
