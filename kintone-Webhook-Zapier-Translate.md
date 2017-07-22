@@ -49,6 +49,69 @@ Copy to Clipboard
 
 <img width="600" src="https://user-images.githubusercontent.com/10201686/28486212-e2cff030-6e34-11e7-9676-c5f8cb70fab2.png">
 
+### 問い合わせアプリの"Webhook"
+"問い合わせアプリ"の設定 > Webhooks を選択
+
+### New Webhook
+"Webhook Endpoint" にコピーしたURLを貼り付ける。 ※「https://」が重複するのでこの部分を削除
+<img width="600" src="https://user-images.githubusercontent.com/10201686/28486481-ff119e22-6e36-11e7-99f6-d183849c0ff6.png">
+
+### Settings
+Update App をクリックして、設定を反映する。
+
+### Edit & Save
+レコード編集画面で保存する。  
+<img width="500" src="https://user-images.githubusercontent.com/10201686/28486551-ae05949c-6e37-11e7-893c-3a2f86c72ac3.png">
+
+### Test Webhooks by Zapier
+"Test Successful!"ならOK  
+
+<img width="600" src="https://user-images.githubusercontent.com/10201686/28486578-12becbb0-6e38-11e7-96a9-e1ae9c6ea009.png">
+
+## Translate
+### Choose an Action App
+Input "Translate"
+
+### Select Translate by Zapier Trigger
+**Translate Text**  
+Translates text you provide into another language. Text is capped at 1000 characters.
+
+### Set up Translate by Zapier Text
+
+| Translate field | Value           |
+| --------------- | --------------- |
+| Source Language | Japanese        |
+| Text            | Record Body Value |
+| Target Language | English         |
+
+### Test Translate by Zapier
+"Test Successful!"ならOK  
+
+## Gmail
+### Choose an Action App
+Input "Gmail"
+
+### Select Gmail Action
+**Send Email**  
+Create and send a new email message.
+
+### Select Gmail Account
+Gmailアカウントがある場合には選択し、ない場合には作成する。
+
+### Set up Gmail Email
+<img width="600" src="https://user-images.githubusercontent.com/10201686/28486758-b256de40-6e3a-11e7-88db-879018394c3d.png">
+
+### Test Gmail
+"Test Successful!"ならOK  
+
+### Awesome! Your Zap is working.
+ZAP name を入れて、OFF → ON に切り替える。  
+
+<img width="600" src="https://user-images.githubusercontent.com/10201686/28486789-0eb481e2-6e3b-11e7-8c7d-70d844bc3556.png">
+
+
+
+
 
 
 
