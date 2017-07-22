@@ -26,7 +26,7 @@ https://developer.cybozu.io/hc/ja/articles/115002588523
 2. [kintoneアプリをはじめから作ろう（ドラッグ・アンド・ドロップ編）](https://github.com/ushiront/kintoneCRM/wiki/kintone-Inquiry)
 3. [複数アプリを関連付けよう（Relational App）](/ushiront/kintoneCRM/wiki/Relational-Apps)
 4. [Zapierを使ってGmailと連携しよう](/ushiront/kintoneCRM/wiki/from-mail-to-kintone-by-zapier)
-5. Webhookを使って翻訳しよう
+5. [Webhookを使って翻訳しよう](/ushiront/kintoneCRM/wiki/kintone-Webhook-Zapier-Translate)
 
 ## Reference
 * [Excelに依存していた情報共有から脱却サイト](https://kintone.cybozu.com/jp/ad029/)
