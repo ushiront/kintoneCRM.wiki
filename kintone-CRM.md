@@ -13,6 +13,16 @@ Check point: app added OK?
 "顧客情報"アプリをクリックし、データをインポートする。  
 <img width="600" src="https://user-images.githubusercontent.com/10201686/28443287-f2d1b660-6d69-11e7-8623-0dddd084312e.png">
 
+### Download Customer Excel data
+インポートする "[CustomerList20.xlsx](https://github.com/ushiront/kintoneCRM/blob/master/CustomerList20.xlsx)" をダウンロードしておく。
+
+### Kintone File Import
+1. Prepare to Import Excel or CSV File
+2. Select Data Scope > First row is header
+3. Match Columns in Imported File to Fields in kintone App
+
+"Impoert" ボタンをクリックする。
+
 ### Always share the new information
 <img width="600" src="https://user-images.githubusercontent.com/10201686/28444031-f50a9f8c-6d6e-11e7-8a95-2a4035e6ffcf.png">
 
