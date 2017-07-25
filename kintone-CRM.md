@@ -21,7 +21,7 @@ Check point: app added OK?
 2. Select Data Scope > First row is header
 3. Match Columns in Imported File to Fields in kintone App
 
-"Impoert" ボタンをクリックする。
+"Import" ボタンをクリックする。
 
 ### Always share the new information
 <img width="600" src="https://user-images.githubusercontent.com/10201686/28444031-f50a9f8c-6d6e-11e7-8a95-2a4035e6ffcf.png">
