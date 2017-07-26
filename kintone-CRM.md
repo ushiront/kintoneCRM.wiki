@@ -1,4 +1,12 @@
 ## Make "kintone CRM" by template apps
+
+### Ready
+- Download Customer Excel data  
+インポートする "[CustomerList20.xlsx](https://github.com/ushiront/kintoneCRM/blob/master/CustomerList20.xlsx)" をダウンロードしておく。
+
+- Download and Import kintone App template  
+In case of domain name is "kintone.com", download and import [kintone app template"Force Automation Pack（CRM）.zip"](https://github.com/ushiront/kintoneCRM/blob/master/Sales%20Force%20Automation%20Pack%EF%BC%88CRM%EF%BC%89.zip)
+
 ### Create App    
 <img width="600" src="https://user-images.githubusercontent.com/10201686/28442976-2f0a25b0-6d68-11e7-950e-9dc2aade7d27.png">
 
